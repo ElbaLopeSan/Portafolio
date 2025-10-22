@@ -1,0 +1,186 @@
+:root{
+  --bg:#0f1220;          /* fondo oscuro elegante */
+  --card:#171a2b;        /* tarjetas */
+  --text:#e8e8ef;        /* texto principal */
+  --muted:#aab;          /* texto secundario */
+  --brand:#6cc3ff;       /* acento 1 */
+  --brand-2:#b987ff;     /* acento 2 */
+  --ok:#7ce38b;          /* verde ok */
+  --link:#8ad1ff;        /* links */
+  --shadow:0 8px 24px rgba(0,0,0,.25);
+}
+
+/* Tema claro al añadir .light al <body> */
+.light{
+  --bg:#f7f7fb;
+  --card:#ffffff;
+  --text:#12131a;
+  --muted:#5b6070;
+  --brand:#1565c0;
+  --brand-2:#6a1b9a;
+  --ok:#1e8e3e;
+  --link:#0b79d0;
+  --shadow:0 12px 24px rgba(0,0,0,.07);
+}
+
+/* =========================
+   Base y layout
+   ========================= */
+html,body{height:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+}
+.container{max-width:1100px; margin:0 auto; padding:24px}
+
+/* =========================
+   Header / Navbar
+   ========================= */
+header{
+  position:sticky; top:0; z-index:10;
+  backdrop-filter:saturate(120%) blur(8px);
+  background:linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,0));
+}
+.nav{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 24px}
+.brand{display:flex; align-items:center; gap:12px}
+.avatar{
+  width:40px; height:40px; border-radius:50%;
+  background:linear-gradient(135deg,#6cc3ff,#b987ff);
+  margin-right:10px; flex-shrink:0; box-shadow:0 0 6px rgba(0,0,0,.15);
+}
+.title{font-weight:700; letter-spacing:.3px}
+.nav a{
+  color:var(--link); text-decoration:none; font-weight:600;
+  transition:opacity .2s ease, text-decoration-color .2s ease;
+}
+.nav a:hover, .nav a:focus-visible{opacity:.9; text-decoration:underline}
+.btn{
+  border:1px solid rgba(255,255,255,.15);
+  padding:8px 14px; border-radius:999px; background:transparent;
+  color:var(--text); cursor:pointer;
+  transition:transform .15s ease, border-color .2s ease;
+}
+.light .btn{ border-color: rgba(0,0,0,.12); } /* mejor contraste en claro */
+.btn:hover{border-color:var(--brand); transform:translateY(-1px)}
+.btn:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.btn[aria-disabled="true"] { opacity:.6; pointer-events:none; }
+
+/* =========================
+   Hero
+   ========================= */
+.hero{display:grid; grid-template-columns:1.2fr .8fr; gap:28px; padding:48px 24px}
+.hero h1{font-size:clamp(28px,4vw,40px); line-height:1.15; margin:8px 0}
+.hero p{color:var(--muted); margin:10px 0 20px}
+.cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:12px}
+.cta .primary{background:linear-gradient(90deg,var(--brand),var(--brand-2)); color:#fff; border:none}
+.cta .ghost{background:transparent}
+.hero-card{background:var(--card); border-radius:18px; padding:18px; box-shadow:var(--shadow)}
+.hero-card ul{margin:0; padding-left:18px}
+
+/* Etiqueta de estado ("Disponible · Remoto / Híbrido")
+   — legible en oscuro y claro */
+.pill{
+  display:inline-block;
+  background:linear-gradient(90deg, #6cc3ff, #b987ff);
+  color:#0f1220; /* texto oscuro sobre degradado claro */
+  font-weight:600; font-size:.9rem;
+  padding:6px 12px; border-radius:999px; box-shadow:0 0 5px rgba(0,0,0,.2);
+}
+.light .pill{
+  color:#fff;
+  background:linear-gradient(90deg, #5a9fff, #a97eff);
+}
+
+/* =========================
+   Secciones y tipografía
+   ========================= */
+section{padding:12px 24px 48px}
+h2{font-size:clamp(22px,3vw,28px); margin:0 0 12px}
+.muted{color:var(--muted)}
+
+/* =========================
+   Chips de skills
+   ========================= */
+.chips{display:flex; flex-wrap:wrap; gap:10px}
+.chip{
+  background:var(--card);
+  border:1px solid rgba(255,255,255,.08);
+  padding:8px 12px; border-radius:999px; font-weight:600
+}
+
+/* =========================
+   Grid reutilizable
+   ========================= */
+.grid{display:grid; gap:18px}
+@media(min-width:720px){
+  .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+  .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+}
+
+/* =========================
+   Cards
+   ========================= */
+.card{
+  background:var(--card); border-radius:18px; padding:18px;
+  box-shadow:var(--shadow); display:flex; flex-direction:column; gap:10px;
+  transition:transform .2s ease, box-shadow .2s ease
+}
+.card:hover{transform:translateY(-2px); box-shadow:0 14px 28px rgba(0,0,0,.28)}
+.card .tag{display:inline-block; font-size:.8rem; opacity:.8}
+.card .tag.web{color:#8ad1ff}
+.card .tag.data{color:#7ce38b}
+.card .tag.ia{color:#e5b3ff}
+.card img{width:100%; height:auto; max-height:220px; object-fit:cover; border-radius:12px; background:#222}
+.card h3{margin:6px 0 4px}
+.card p{margin:0; color:var(--muted)}
+
+/* Thumbnails por CSS (sin imágenes externas) */
+.thumb{
+  height:160px; border-radius:12px;
+  display:flex; align-items:flex-end; padding:12px;
+  position:relative; overflow:hidden; box-shadow:var(--shadow);
+}
+.thumb.web{  background:linear-gradient(135deg,#0f1220 0%, #6cc3ff 60%, #b987ff 100%) }
+.thumb.data{ background:linear-gradient(135deg,#0f1220 0%, #7ce38b 60%, #6cc3ff 100%) }
+.thumb::after{
+  content:""; position:absolute; inset:0;
+  background:radial-gradient(transparent, rgba(0,0,0,.45)); opacity:.25;
+}
+.thumb span{
+  position:relative; z-index:1; background:rgba(0,0,0,.45);
+  color:#fff; padding:6px 10px; border-radius:8px; font-weight:700; backdrop-filter:blur(4px);
+}
+
+/* =========================
+   Footer
+   ========================= */
+footer{padding:28px 24px 60px; color:var(--muted); text-align:center}
+
+/* =========================
+   Utilidades y accesibilidad
+   ========================= */
+.row{display:flex; flex-wrap:wrap; align-items:center; gap:12px}
+.space{height:16px}
+
+/* Evita que el header sticky tape títulos al ir a #anclas */
+:target { scroll-margin-top: 80px; }
+
+/* Transiciones suaves (respetando reduced motion) */
+* { transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+/* =========================
+   Responsivo
+   ========================= */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;}
+}
+@media (max-width: 480px) {
+  .hero { padding: 32px 16px; gap: 18px; }
+  .cta .btn { padding: 10px 14px; }
+}
+@media (min-width: 900px) and (max-width: 1200px) {
+  .grid { gap: 22px; }
+}

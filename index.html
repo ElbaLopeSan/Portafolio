@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elba López Santos · Desarrolladora Web & Analista de Datos</title>
+  <meta name="description" content="Portafolio de Elba López Santos, desarrolladora web y analista de datos. Proyectos de Full Stack, Data Science e IA aplicada." />
+  <meta name="author" content="Elba López Santos" />
+
+  <!-- ✅ Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true"></div>
+        <div class="title">Elba López Santos · <span class="muted">Web & Data</span></div>
+      </div>
+      <nav class="row">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#skills">Skills</a>
+        <a href="#cv">CV</a>
+        <button id="theme" class="btn" aria-label="Cambiar tema">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 🏠 HERO -->
+    <section aria-labelledby="hero-title" class="hero">
+      <div>
+        <span class="pill">Disponible · Remoto / Híbrido</span>
+        <h1 id="hero-title">Desarrolladora web y analista de datos</h1>
+        <p>
+          Formación en desarrollo Full Stack (HTML, CSS, JS, Node.js, React, SQL) y Data/IA (Python, ML, DL, LLMs). 
+          Experiencia previa en atención al cliente, coordinación y entornos de alta demanda. 
+          Interés en automatización con GitHub Actions.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn ghost" href="mailto:slable@hotmail.com">Contactar</a>
+          <a class="btn ghost" href="https://github.com/ElbaLopeSan" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/elba-l%C3%B3pez-santos-749001358/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2 style="margin-top:0">Contacto</h2>
+        <ul>
+          <li>📍 La Fuente de San Esteban, Salamanca</li>
+          <li>📧 <a href="mailto:slable@hotmail.com">slable@hotmail.com</a></li>
+          <li>📱 696 444 610</li>
+          <li>💻 <a href="https://github.com/ElbaLopeSan" target="_blank" rel="noopener">github.com/ElbaLopeSan</a></li>
+          <li>🔗 <a href="https://www.linkedin.com/in/elba-l%C3%B3pez-santos-749001358/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- 💻 PROYECTOS -->
+    <section id="proyectos" aria-labelledby="proj-title">
+      <h2 id="proj-title">Proyectos destacados</h2>
+      <p class="muted">Web · Data · IA. Repos y demos enlazadas.</p>
+      <div class="space"></div>
+      <div class="grid cols-2" id="project-grid">
+        
+        <!-- Juego del Ahorcado -->
+        <article class="card" data-tags="web,frontend">
+          <div class="thumb web"><span>Juego del Ahorcado</span></div>
+          <div class="row" style="justify-content:space-between">
+            <h3>Juego del Ahorcado (Web)</h3>
+            <span class="tag web">Web</span>
+          </div>
+          <p>Proyecto inicial de desarrollo web. Lógica de juego, estados y manejo del DOM con JavaScript.</p>
+          <div class="row">
+            <a class="btn" href="https://github.com/ElbaLopeSan/Juego-Ahorcado" target="_blank" rel="noopener">Repo</a>
+          </div>
+        </article>
+
+        <!-- Segunda Tec -->
+        <article class="card" data-tags="web,fullstack">
+          <div class="thumb web"><span>Segunda Tec</span></div>
+          <div class="row" style="justify-content:space-between">
+            <h3>Segunda Tec (Full Stack)</h3>
+            <span class="tag web">Web</span>
+          </div>
+          <p>Aplicación de compra-venta de tecnología. Autenticación, publicación y edición de artículos, filtros avanzados, valoraciones y transacciones.</p>
+          <div class="row">
+            <a class="btn" href="https://github.com/ElbaLopeSan/PFB_Compra_Venta" target="_blank" rel="noopener">Repo</a>
+            <a class="btn" href="#" aria-disabled="true" title="Añade aquí la URL del despliegue">Demo</a>
+          </div>
+        </article>
+
+        <!-- Proyecto inicial Data & IA -->
+        <article class="card" data-tags="data,ia">
+          <div class="thumb data"><span>Proyecto inicial · Data & IA</span></div>
+          <div class="row" style="justify-content:space-between">
+            <h3>Proyecto inicial (Data & IA)</h3>
+            <span class="tag data">Data</span>
+          </div>
+          <p>Exploración de datos y primeros modelos con Python (pandas, seaborn, scikit-learn). Documentación en notebooks.</p>
+          <div class="row">
+            <a class="btn" href="https://github.com/ElbaLopeSan/proyecto_inicial_DAI03RT" target="_blank" rel="noopener">Repo</a>
+          </div>
+        </article>
+
+        <!-- Proyecto final Data & IA -->
+        <article class="card" data-tags="data,ia">
+          <div class="thumb data"><span>Proyecto final · Data & IA</span></div>
+          <div class="row" style="justify-content:space-between">
+            <h3>Proyecto final (Data & IA)</h3>
+            <span class="tag data">Data</span>
+          </div>
+          <p>Proyecto de fin de bootcamp: pipeline de datos, modelado y visualizaciones. Enfoque práctico y reproducible.</p>
+          <div class="row">
+            <a class="btn" href="https://github.com/ElbaLopeSan/dai03rt_proyecto" target="_blank" rel="noopener">Repo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 🧠 SKILLS -->
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Competencias técnicas</h2>
+      <div class="chips">
+        <span class="chip">JavaScript</span>
+        <span class="chip">Python</span>
+        <span class="chip">SQL</span>
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">React</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">Express</span>
+        <span class="chip">Pandas</span>
+        <span class="chip">NumPy</span>
+        <span class="chip">Matplotlib</span>
+        <span class="chip">Seaborn</span>
+        <span class="chip">Scikit-learn</span>
+        <span class="chip">TensorFlow</span>
+        <span class="chip">Git</span>
+        <span class="chip">GitHub</span>
+        <span class="chip">GitHub Actions</span>
+        <span class="chip">Postman</span>
+        <span class="chip">MySQL</span>
+        <span class="chip">VSCode</span>
+        <span class="chip">AWS</span>
+        <span class="chip">Linux</span>
+      </div>
+    </section>
+
+    <!-- 🎓 FORMACIÓN & PERFIL -->
+    <section class="grid cols-2" aria-labelledby="formacion-title">
+      <article class="card" id="perfil">
+        <h2>Perfil profesional</h2>
+        <p>
+          Desarrolladora web y analista de datos, formada en desarrollo full stack y ciencia de datos e IA aplicada.
+          Amplia trayectoria previa en hostelería y estética (atención al cliente, coordinación y trabajo en entornos exigentes).
+          Actualmente amplío conocimientos en herramientas de automatización como Git y GitHub Actions.
+        </p>
+      </article>
+      <article class="card" id="formacion">
+        <h2 id="formacion-title">Formación</h2>
+        <ul>
+          <li><strong>Bootcamp Web Development</strong> – Hack a Boss (256 h) · Nov 2024 – Mar 2025</li>
+          <li><strong>Bootcamp Data & IA Aplicada</strong> – Hack a Boss (196 h) · Jun – Sep 2025</li>
+          <li><strong>Curso de GitHub</strong> – En curso (2025)</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 📄 CV -->
+    <section id="cv" aria-labelledby="cv-title">
+      <h2 id="cv-title">CV y contacto</h2>
+      <p class="muted">Descarga mi CV en PDF o escríbeme.</p>
+      <div class="row">
+        <a class="btn" href="Elba_Lopez_Santos_CV.pdf" target="_blank">Descargar CV (PDF)</a>
+        <a class="btn" href="mailto:slable@hotmail.com">Email</a>
+        <a class="btn" href="tel:+34696444610">Llamar</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="year"></span> Elba López Santos · Español · Inglés (intermedio)</div>
+  </footer>
+
+  <!-- JS principal -->
+  <script src="script.js"></script>
+
+  <!-- SEO JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Elba López Santos",
+    "jobTitle": "Desarrolladora web y analista de datos",
+    "email": "mailto:slable@hotmail.com",
+    "telephone": "+34 696 444 610",
+    "url": "",
+    "sameAs": [
+      "https://github.com/ElbaLopeSan",
+      "https://www.linkedin.com/in/elba-l%C3%B3pez-santos-749001358/"
+    ]
+  }
+  </script>
+</body>
+</html>
